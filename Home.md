@@ -1,6 +1,6 @@
 ### Welcome to the EMFIncQuery-CPP wiki!
 
-If you are new here, check out the contributors guide and read the user guide.
+If you are new here, check out the [[Contributors' Guide|Contributors' Guide]] and read the user guide.
 
 # Overview
 
