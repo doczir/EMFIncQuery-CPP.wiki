@@ -1,8 +1,15 @@
+### Generate C++ code from model
+
+1. Create a `*.ecore` model
+1. Right click on the ECore model, from the context menu select ECore Generator -> Generate C++ files
+
+(This is an unfinished experimental feature with many bugs)
+
 ### Generate C++ code from queries
 
-1. Create a `*.vql` file.
-1. Import the ECore models and write your patterns.
-1. To generate code, right click on the `*.vql` file, select the `Generate query code...` submenu and choose either runtime or iterator based codegeneration.
+1. Create a `*.vql` file
+1. Import the ECore models and write your patterns
+1. To generate code, right click on the `*.vql` file, select the `Generate query code...` submenu and choose either runtime or iterator based codegeneration
 
 ### Exploring the generated code
 
