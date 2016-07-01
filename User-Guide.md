@@ -98,3 +98,16 @@ int main(int argc, char **argv) {
 ### Compiling the code
 
 As both the runtime and the generated code is header only, the only necessary additional compilation configuration is the inclusion of the root directory of both the runtime and the generated code.
+
+### Generating code for bound parameters
+
+There is support for query code generation with bound parameters. Parameter bindings have to be marked on the pattern with an annotation for the search plan to be generated. The bound parameters can be indicated with the `@Bind`annotation as shown in the example below. 
+
+```
+@Bind(parameters={name})
+pattern teacherName(teacher, name) {
+	Teacher.name(teacher, name);
+}
+```
+
+Multiple parameters can be bound at the same time with enumerating them in a comma separated list, i.e. `@Bind(parameters={param1, param2})`. A single pattern can have multiple bindings defined.
